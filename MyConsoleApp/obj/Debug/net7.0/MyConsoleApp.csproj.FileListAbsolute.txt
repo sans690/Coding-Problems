@@ -1,0 +1,15 @@
+/Users/saniyahsmith/Coding Problems/MyConsoleApp/bin/Debug/net7.0/MyConsoleApp
+/Users/saniyahsmith/Coding Problems/MyConsoleApp/bin/Debug/net7.0/MyConsoleApp.deps.json
+/Users/saniyahsmith/Coding Problems/MyConsoleApp/bin/Debug/net7.0/MyConsoleApp.runtimeconfig.json
+/Users/saniyahsmith/Coding Problems/MyConsoleApp/bin/Debug/net7.0/MyConsoleApp.dll
+/Users/saniyahsmith/Coding Problems/MyConsoleApp/bin/Debug/net7.0/MyConsoleApp.pdb
+/Users/saniyahsmith/Coding Problems/MyConsoleApp/obj/Debug/net7.0/MyConsoleApp.csproj.AssemblyReference.cache
+/Users/saniyahsmith/Coding Problems/MyConsoleApp/obj/Debug/net7.0/MyConsoleApp.GeneratedMSBuildEditorConfig.editorconfig
+/Users/saniyahsmith/Coding Problems/MyConsoleApp/obj/Debug/net7.0/MyConsoleApp.AssemblyInfoInputs.cache
+/Users/saniyahsmith/Coding Problems/MyConsoleApp/obj/Debug/net7.0/MyConsoleApp.AssemblyInfo.cs
+/Users/saniyahsmith/Coding Problems/MyConsoleApp/obj/Debug/net7.0/MyConsoleApp.csproj.CoreCompileInputs.cache
+/Users/saniyahsmith/Coding Problems/MyConsoleApp/obj/Debug/net7.0/MyConsoleApp.dll
+/Users/saniyahsmith/Coding Problems/MyConsoleApp/obj/Debug/net7.0/refint/MyConsoleApp.dll
+/Users/saniyahsmith/Coding Problems/MyConsoleApp/obj/Debug/net7.0/MyConsoleApp.pdb
+/Users/saniyahsmith/Coding Problems/MyConsoleApp/obj/Debug/net7.0/MyConsoleApp.genruntimeconfig.cache
+/Users/saniyahsmith/Coding Problems/MyConsoleApp/obj/Debug/net7.0/ref/MyConsoleApp.dll
